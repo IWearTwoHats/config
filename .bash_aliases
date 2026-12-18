@@ -20,6 +20,7 @@ alias gd='git diff'
 alias gplsu='git pull --set-upstream origin main'
 
 # Data visualization
+alias pv='pv -c'
 alias diff='diff -u --color'
 alias ro='vim -R'
 if [ -f '/usr/bin/batcat' ]; then
